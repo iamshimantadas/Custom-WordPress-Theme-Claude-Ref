@@ -5,7 +5,7 @@ If you cannot access the source, stop and tell me. Do not guess its content.
 
 ALREADY ACTIVE: ACF PRO, Classic Editor, Contact Form 7.
 
-For theme inspiration(for output theme structure): https://github.com/iamshimantadas/Custom-WordPress-Theme-Claude-Ref
+For theme inspiration(for output theme structure[redy only, dont push anything here or get any design inspiration from it, just theme required skeleton]): https://github.com/iamshimantadas/Custom-WordPress-Theme-Claude-Ref
 
 1. ANALYZE
 Read all HTML pages fully, shared header/footer once. Do not read minified,
