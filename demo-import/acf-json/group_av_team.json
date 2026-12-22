@@ -1,0 +1,74 @@
+{
+ "key": "group_av_team",
+ "title": "Team Member",
+ "fields": [
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Profile",
+   "placement": "top",
+   "key": "field_av_team_tab0"
+  },
+  {
+   "name": "photo",
+   "type": "image",
+   "label": "Photo",
+   "return_format": "id",
+   "preview_size": "medium",
+   "library": "all",
+   "key": "field_av_team_photo"
+  },
+  {
+   "name": "role",
+   "type": "text",
+   "label": "Role",
+   "key": "field_av_team_role"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Social",
+   "placement": "top",
+   "key": "field_av_team_tab3"
+  },
+  {
+   "name": "socials",
+   "type": "repeater",
+   "label": "Social links",
+   "sub_fields": [
+    {
+     "name": "icon",
+     "type": "text",
+     "label": "Font Awesome class",
+     "key": "field_av_team_socials_icon"
+    },
+    {
+     "name": "url",
+     "type": "text",
+     "label": "Link",
+     "key": "field_av_team_socials_url"
+    }
+   ],
+   "layout": "table",
+   "button_label": "Add Row",
+   "key": "field_av_team_socials"
+  }
+ ],
+ "location": [
+  [
+   {
+    "param": "post_type",
+    "operator": "==",
+    "value": "team_member"
+   }
+  ]
+ ],
+ "menu_order": 0,
+ "position": "normal",
+ "style": "default",
+ "label_placement": "top",
+ "instruction_placement": "label",
+ "hide_on_screen": "",
+ "active": true,
+ "description": ""
+}

@@ -1,0 +1,107 @@
+{
+ "key": "group_av_contact_page",
+ "title": "Contact Page",
+ "fields": [
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Contact Info",
+   "placement": "top",
+   "key": "field_av_contact_page_tab0"
+  },
+  {
+   "name": "contact_subtitle",
+   "type": "text",
+   "label": "Contact Subtitle",
+   "key": "field_av_contact_page_contact_subtitle"
+  },
+  {
+   "name": "contact_title",
+   "type": "text",
+   "label": "Contact Title",
+   "key": "field_av_contact_page_contact_title"
+  },
+  {
+   "name": "contact_text",
+   "type": "textarea",
+   "label": "Contact Text",
+   "rows": 3,
+   "new_lines": "",
+   "key": "field_av_contact_page_contact_text"
+  },
+  {
+   "name": "contact_items",
+   "type": "repeater",
+   "label": "Contact Items",
+   "sub_fields": [
+    {
+     "name": "icon",
+     "type": "image",
+     "label": "Icon",
+     "return_format": "id",
+     "preview_size": "medium",
+     "library": "all",
+     "key": "field_av_contact_page_contact_items_icon"
+    },
+    {
+     "name": "label",
+     "type": "text",
+     "label": "Label",
+     "key": "field_av_contact_page_contact_items_label"
+    },
+    {
+     "name": "value",
+     "type": "text",
+     "label": "Value",
+     "key": "field_av_contact_page_contact_items_value"
+    }
+   ],
+   "layout": "block",
+   "button_label": "Add Row",
+   "key": "field_av_contact_page_contact_items"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Form",
+   "placement": "top",
+   "key": "field_av_contact_page_tab5"
+  },
+  {
+   "name": "contact_form",
+   "type": "text",
+   "label": "Contact Form 7 shortcode",
+   "key": "field_av_contact_page_contact_form"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Map",
+   "placement": "top",
+   "key": "field_av_contact_page_tab7"
+  },
+  {
+   "name": "map_url",
+   "type": "url",
+   "label": "Google Maps embed URL",
+   "key": "field_av_contact_page_map_url"
+  }
+ ],
+ "location": [
+  [
+   {
+    "param": "page_template",
+    "operator": "==",
+    "value": "page-templates/contact.php"
+   }
+  ]
+ ],
+ "menu_order": 1,
+ "position": "normal",
+ "style": "default",
+ "label_placement": "top",
+ "instruction_placement": "label",
+ "hide_on_screen": "",
+ "active": true,
+ "description": ""
+}

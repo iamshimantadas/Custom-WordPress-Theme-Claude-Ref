@@ -1,0 +1,22 @@
+{
+ "key": "ui_options_page_av_avenix_common",
+ "title": "Common Sections",
+ "page_title": "Common Sections",
+ "menu_title": "Common Sections",
+ "menu_slug": "avenix-common",
+ "parent_slug": "avenix-settings",
+ "advanced_configuration": true,
+ "menu_order": 1,
+ "active": true,
+ "capability": "edit_posts",
+ "redirect": false,
+ "post_id": "options",
+ "autoload": false,
+ "update_button": "Update",
+ "updated_message": "Options Updated",
+ "menu_icon": {
+  "type": "dashicons",
+  "value": "dashicons-admin-generic"
+ },
+ "position": ""
+}

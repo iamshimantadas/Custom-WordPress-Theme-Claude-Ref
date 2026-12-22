@@ -1,0 +1,214 @@
+{
+ "key": "group_av_common",
+ "title": "Common Sections",
+ "fields": [
+  {
+   "name": "",
+   "type": "tab",
+   "label": "About",
+   "placement": "top",
+   "key": "field_av_common_tab0"
+  },
+  {
+   "name": "about_image_1",
+   "type": "image",
+   "label": "About Image 1",
+   "return_format": "id",
+   "preview_size": "medium",
+   "library": "all",
+   "key": "field_av_common_about_image_1"
+  },
+  {
+   "name": "about_image_2",
+   "type": "image",
+   "label": "About Image 2",
+   "return_format": "id",
+   "preview_size": "medium",
+   "library": "all",
+   "key": "field_av_common_about_image_2"
+  },
+  {
+   "name": "about_subtitle",
+   "type": "text",
+   "label": "About Subtitle",
+   "key": "field_av_common_about_subtitle"
+  },
+  {
+   "name": "about_title",
+   "type": "text",
+   "label": "About Title",
+   "key": "field_av_common_about_title"
+  },
+  {
+   "name": "about_paragraphs",
+   "type": "repeater",
+   "label": "About Paragraphs",
+   "sub_fields": [
+    {
+     "name": "text",
+     "type": "textarea",
+     "label": "Text",
+     "rows": 3,
+     "new_lines": "",
+     "key": "field_av_common_about_paragraphs_text"
+    }
+   ],
+   "layout": "block",
+   "button_label": "Add Row",
+   "key": "field_av_common_about_paragraphs"
+  },
+  {
+   "name": "about_items",
+   "type": "repeater",
+   "label": "About Items",
+   "sub_fields": [
+    {
+     "name": "icon",
+     "type": "image",
+     "label": "Icon",
+     "return_format": "id",
+     "preview_size": "medium",
+     "library": "all",
+     "key": "field_av_common_about_items_icon"
+    },
+    {
+     "name": "title",
+     "type": "text",
+     "label": "Title",
+     "key": "field_av_common_about_items_title"
+    }
+   ],
+   "layout": "block",
+   "button_label": "Add Row",
+   "key": "field_av_common_about_items"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Counters",
+   "placement": "top",
+   "key": "field_av_common_tab7"
+  },
+  {
+   "name": "counters",
+   "type": "repeater",
+   "label": "Counters",
+   "sub_fields": [
+    {
+     "name": "number",
+     "type": "text",
+     "label": "Number",
+     "key": "field_av_common_counters_number"
+    },
+    {
+     "name": "suffix",
+     "type": "text",
+     "label": "Suffix",
+     "key": "field_av_common_counters_suffix"
+    },
+    {
+     "name": "title",
+     "type": "text",
+     "label": "Title",
+     "key": "field_av_common_counters_title"
+    },
+    {
+     "name": "text",
+     "type": "textarea",
+     "label": "Text",
+     "rows": 3,
+     "new_lines": "",
+     "key": "field_av_common_counters_text"
+    }
+   ],
+   "layout": "block",
+   "button_label": "Add Row",
+   "key": "field_av_common_counters"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Core Values",
+   "placement": "top",
+   "key": "field_av_common_tab9"
+  },
+  {
+   "name": "core_subtitle",
+   "type": "text",
+   "label": "Core Subtitle",
+   "key": "field_av_common_core_subtitle"
+  },
+  {
+   "name": "core_title",
+   "type": "text",
+   "label": "Core Title",
+   "key": "field_av_common_core_title"
+  },
+  {
+   "name": "core_faqs",
+   "type": "repeater",
+   "label": "FAQs",
+   "sub_fields": [
+    {
+     "name": "question",
+     "type": "text",
+     "label": "Question",
+     "key": "field_av_common_core_faqs_question"
+    },
+    {
+     "name": "answer",
+     "type": "textarea",
+     "label": "Answer",
+     "rows": 3,
+     "new_lines": "",
+     "key": "field_av_common_core_faqs_answer"
+    }
+   ],
+   "layout": "block",
+   "button_label": "Add Row",
+   "key": "field_av_common_core_faqs"
+  },
+  {
+   "name": "core_slides",
+   "type": "repeater",
+   "label": "Core Slides",
+   "sub_fields": [
+    {
+     "name": "image",
+     "type": "image",
+     "label": "Image",
+     "return_format": "id",
+     "preview_size": "medium",
+     "library": "all",
+     "key": "field_av_common_core_slides_image"
+    }
+   ],
+   "layout": "block",
+   "button_label": "Add Row",
+   "key": "field_av_common_core_slides"
+  },
+  {
+   "name": "core_single_heading",
+   "type": "text",
+   "label": "FAQ heading on detail pages",
+   "key": "field_av_common_core_single_heading"
+  }
+ ],
+ "location": [
+  [
+   {
+    "param": "options_page",
+    "operator": "==",
+    "value": "avenix-common"
+   }
+  ]
+ ],
+ "menu_order": 0,
+ "position": "normal",
+ "style": "default",
+ "label_placement": "top",
+ "instruction_placement": "label",
+ "hide_on_screen": "",
+ "active": true,
+ "description": ""
+}

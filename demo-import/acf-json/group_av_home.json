@@ -1,0 +1,693 @@
+{
+ "key": "group_av_home",
+ "title": "Home Page",
+ "fields": [
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Hero",
+   "placement": "top",
+   "key": "field_av_home_tab0"
+  },
+  {
+   "name": "hero_subtitle",
+   "type": "text",
+   "label": "Hero Subtitle",
+   "key": "field_av_home_hero_subtitle"
+  },
+  {
+   "name": "hero_title",
+   "type": "text",
+   "label": "Hero Title",
+   "key": "field_av_home_hero_title"
+  },
+  {
+   "name": "hero_text",
+   "type": "textarea",
+   "label": "Hero Text",
+   "rows": 3,
+   "new_lines": "",
+   "key": "field_av_home_hero_text"
+  },
+  {
+   "name": "hero_video",
+   "type": "file",
+   "label": "Hero Video",
+   "return_format": "url",
+   "mime_types": "mp4,webm",
+   "key": "field_av_home_hero_video"
+  },
+  {
+   "name": "hero_buttons",
+   "type": "repeater",
+   "label": "Hero Buttons",
+   "sub_fields": [
+    {
+     "name": "button",
+     "type": "link",
+     "label": "Button",
+     "return_format": "array",
+     "key": "field_av_home_hero_buttons_button"
+    },
+    {
+     "name": "highlighted",
+     "type": "true_false",
+     "label": "Highlighted",
+     "ui": 1,
+     "key": "field_av_home_hero_buttons_highlighted"
+    }
+   ],
+   "layout": "block",
+   "button_label": "Add Row",
+   "key": "field_av_home_hero_buttons"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Ticker",
+   "placement": "top",
+   "key": "field_av_home_tab6"
+  },
+  {
+   "name": "ticker_items",
+   "type": "repeater",
+   "label": "Ticker items",
+   "sub_fields": [
+    {
+     "name": "icon",
+     "type": "image",
+     "label": "Icon",
+     "return_format": "id",
+     "preview_size": "medium",
+     "library": "all",
+     "key": "field_av_home_ticker_items_icon"
+    },
+    {
+     "name": "text",
+     "type": "text",
+     "label": "Text",
+     "key": "field_av_home_ticker_items_text"
+    }
+   ],
+   "layout": "block",
+   "button_label": "Add Row",
+   "key": "field_av_home_ticker_items"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "About",
+   "placement": "top",
+   "key": "field_av_home_tab8"
+  },
+  {
+   "name": "",
+   "type": "message",
+   "label": "Common section",
+   "message": "Edit this section in Theme Settings > Common Sections.",
+   "key": "field_av_home_message9"
+  },
+  {
+   "name": "home_about_button",
+   "type": "link",
+   "label": "Home About Button",
+   "return_format": "array",
+   "key": "field_av_home_home_about_button"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Worship",
+   "placement": "top",
+   "key": "field_av_home_tab11"
+  },
+  {
+   "name": "worship_subtitle",
+   "type": "text",
+   "label": "Worship Subtitle",
+   "key": "field_av_home_worship_subtitle"
+  },
+  {
+   "name": "worship_title",
+   "type": "text",
+   "label": "Worship Title",
+   "key": "field_av_home_worship_title"
+  },
+  {
+   "name": "worship_feature_image",
+   "type": "image",
+   "label": "Worship Feature Image",
+   "return_format": "id",
+   "preview_size": "medium",
+   "library": "all",
+   "key": "field_av_home_worship_feature_image"
+  },
+  {
+   "name": "worship_feature_title",
+   "type": "text",
+   "label": "Worship Feature Title",
+   "key": "field_av_home_worship_feature_title"
+  },
+  {
+   "name": "worship_feature_text",
+   "type": "textarea",
+   "label": "Worship Feature Text",
+   "rows": 3,
+   "new_lines": "",
+   "key": "field_av_home_worship_feature_text"
+  },
+  {
+   "name": "worship_feature_link",
+   "type": "link",
+   "label": "Worship Feature Link",
+   "return_format": "array",
+   "key": "field_av_home_worship_feature_link"
+  },
+  {
+   "name": "worship_items",
+   "type": "repeater",
+   "label": "Worship Items",
+   "sub_fields": [
+    {
+     "name": "image",
+     "type": "image",
+     "label": "Image",
+     "return_format": "id",
+     "preview_size": "medium",
+     "library": "all",
+     "key": "field_av_home_worship_items_image"
+    },
+    {
+     "name": "title",
+     "type": "text",
+     "label": "Title",
+     "key": "field_av_home_worship_items_title"
+    },
+    {
+     "name": "text",
+     "type": "textarea",
+     "label": "Text",
+     "rows": 3,
+     "new_lines": "",
+     "key": "field_av_home_worship_items_text"
+    },
+    {
+     "name": "link",
+     "type": "link",
+     "label": "Link",
+     "return_format": "array",
+     "key": "field_av_home_worship_items_link"
+    }
+   ],
+   "layout": "block",
+   "button_label": "Add Row",
+   "key": "field_av_home_worship_items"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Counters",
+   "placement": "top",
+   "key": "field_av_home_tab19"
+  },
+  {
+   "name": "",
+   "type": "message",
+   "label": "Common section",
+   "message": "Edit this section in Theme Settings > Common Sections.",
+   "key": "field_av_home_message20"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Mission",
+   "placement": "top",
+   "key": "field_av_home_tab21"
+  },
+  {
+   "name": "mission_subtitle",
+   "type": "text",
+   "label": "Mission Subtitle",
+   "key": "field_av_home_mission_subtitle"
+  },
+  {
+   "name": "mission_title",
+   "type": "text",
+   "label": "Mission Title",
+   "key": "field_av_home_mission_title"
+  },
+  {
+   "name": "mission_lead",
+   "type": "textarea",
+   "label": "Mission Lead",
+   "rows": 3,
+   "new_lines": "",
+   "key": "field_av_home_mission_lead"
+  },
+  {
+   "name": "mission_text",
+   "type": "textarea",
+   "label": "Mission Text",
+   "rows": 3,
+   "new_lines": "",
+   "key": "field_av_home_mission_text"
+  },
+  {
+   "name": "mission_button",
+   "type": "link",
+   "label": "Mission Button",
+   "return_format": "array",
+   "key": "field_av_home_mission_button"
+  },
+  {
+   "name": "mission_image",
+   "type": "image",
+   "label": "Mission Image",
+   "return_format": "id",
+   "preview_size": "medium",
+   "library": "all",
+   "key": "field_av_home_mission_image"
+  },
+  {
+   "name": "mission_circle",
+   "type": "image",
+   "label": "Mission Circle",
+   "return_format": "id",
+   "preview_size": "medium",
+   "library": "all",
+   "key": "field_av_home_mission_circle"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Services",
+   "placement": "top",
+   "key": "field_av_home_tab29"
+  },
+  {
+   "name": "services_subtitle",
+   "type": "text",
+   "label": "Services Subtitle",
+   "key": "field_av_home_services_subtitle"
+  },
+  {
+   "name": "services_title",
+   "type": "text",
+   "label": "Services Title",
+   "key": "field_av_home_services_title"
+  },
+  {
+   "name": "home_services",
+   "type": "post_object",
+   "label": "Home Services",
+   "post_type": [
+    "service"
+   ],
+   "multiple": 1,
+   "return_format": "id",
+   "ui": 1,
+   "allow_null": 1,
+   "key": "field_av_home_home_services"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Second Ticker",
+   "placement": "top",
+   "key": "field_av_home_tab33"
+  },
+  {
+   "name": "ticker2_items",
+   "type": "repeater",
+   "label": "Ticker items",
+   "sub_fields": [
+    {
+     "name": "icon",
+     "type": "image",
+     "label": "Icon",
+     "return_format": "id",
+     "preview_size": "medium",
+     "library": "all",
+     "key": "field_av_home_ticker2_items_icon"
+    },
+    {
+     "name": "text",
+     "type": "text",
+     "label": "Text",
+     "key": "field_av_home_ticker2_items_text"
+    }
+   ],
+   "layout": "block",
+   "button_label": "Add Row",
+   "key": "field_av_home_ticker2_items"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Ministries",
+   "placement": "top",
+   "key": "field_av_home_tab35"
+  },
+  {
+   "name": "ministries_subtitle",
+   "type": "text",
+   "label": "Ministries Subtitle",
+   "key": "field_av_home_ministries_subtitle"
+  },
+  {
+   "name": "ministries_title",
+   "type": "text",
+   "label": "Ministries Title",
+   "key": "field_av_home_ministries_title"
+  },
+  {
+   "name": "home_ministries",
+   "type": "post_object",
+   "label": "Home Ministries",
+   "post_type": [
+    "ministry"
+   ],
+   "multiple": 1,
+   "return_format": "id",
+   "ui": 1,
+   "allow_null": 1,
+   "key": "field_av_home_home_ministries"
+  },
+  {
+   "name": "ministries_footer_text",
+   "type": "textarea",
+   "label": "Ministries Footer Text",
+   "rows": 3,
+   "new_lines": "",
+   "key": "field_av_home_ministries_footer_text"
+  },
+  {
+   "name": "ministries_footer_link",
+   "type": "link",
+   "label": "Ministries Footer Link",
+   "return_format": "array",
+   "key": "field_av_home_ministries_footer_link"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Sermons",
+   "placement": "top",
+   "key": "field_av_home_tab41"
+  },
+  {
+   "name": "sermons_subtitle",
+   "type": "text",
+   "label": "Sermons Subtitle",
+   "key": "field_av_home_sermons_subtitle"
+  },
+  {
+   "name": "sermons_title",
+   "type": "text",
+   "label": "Sermons Title",
+   "key": "field_av_home_sermons_title"
+  },
+  {
+   "name": "home_sermons",
+   "type": "post_object",
+   "label": "Home Sermons",
+   "post_type": [
+    "sermon"
+   ],
+   "multiple": 1,
+   "return_format": "id",
+   "ui": 1,
+   "allow_null": 1,
+   "key": "field_av_home_home_sermons"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Verse",
+   "placement": "top",
+   "key": "field_av_home_tab45"
+  },
+  {
+   "name": "verse_subtitle",
+   "type": "text",
+   "label": "Verse Subtitle",
+   "key": "field_av_home_verse_subtitle"
+  },
+  {
+   "name": "verse_title",
+   "type": "text",
+   "label": "Verse Title",
+   "key": "field_av_home_verse_title"
+  },
+  {
+   "name": "verse_text",
+   "type": "textarea",
+   "label": "Verse Text",
+   "rows": 3,
+   "new_lines": "",
+   "key": "field_av_home_verse_text"
+  },
+  {
+   "name": "verse_button",
+   "type": "link",
+   "label": "Verse Button",
+   "return_format": "array",
+   "key": "field_av_home_verse_button"
+  },
+  {
+   "name": "verse_bg",
+   "type": "image",
+   "label": "Background (optional)",
+   "return_format": "id",
+   "preview_size": "medium",
+   "library": "all",
+   "key": "field_av_home_verse_bg"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Call to Action",
+   "placement": "top",
+   "key": "field_av_home_tab51"
+  },
+  {
+   "name": "cta_title",
+   "type": "textarea",
+   "label": "Cta Title",
+   "rows": 3,
+   "new_lines": "",
+   "key": "field_av_home_cta_title"
+  },
+  {
+   "name": "cta_button",
+   "type": "link",
+   "label": "Cta Button",
+   "return_format": "array",
+   "key": "field_av_home_cta_button"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Event",
+   "placement": "top",
+   "key": "field_av_home_tab54"
+  },
+  {
+   "name": "event_image",
+   "type": "image",
+   "label": "Event Image",
+   "return_format": "id",
+   "preview_size": "medium",
+   "library": "all",
+   "key": "field_av_home_event_image"
+  },
+  {
+   "name": "event_subtitle",
+   "type": "text",
+   "label": "Event Subtitle",
+   "key": "field_av_home_event_subtitle"
+  },
+  {
+   "name": "event_title",
+   "type": "text",
+   "label": "Event Title",
+   "key": "field_av_home_event_title"
+  },
+  {
+   "name": "event_details",
+   "type": "repeater",
+   "label": "Event Details",
+   "sub_fields": [
+    {
+     "name": "icon",
+     "type": "text",
+     "label": "Font Awesome class",
+     "key": "field_av_home_event_details_icon"
+    },
+    {
+     "name": "text",
+     "type": "text",
+     "label": "Text",
+     "key": "field_av_home_event_details_text"
+    }
+   ],
+   "layout": "block",
+   "button_label": "Add Row",
+   "key": "field_av_home_event_details"
+  },
+  {
+   "name": "event_text",
+   "type": "textarea",
+   "label": "Event Text",
+   "rows": 3,
+   "new_lines": "",
+   "key": "field_av_home_event_text"
+  },
+  {
+   "name": "event_button",
+   "type": "link",
+   "label": "Event Button",
+   "return_format": "array",
+   "key": "field_av_home_event_button"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Donate",
+   "placement": "top",
+   "key": "field_av_home_tab61"
+  },
+  {
+   "name": "donate_video",
+   "type": "url",
+   "label": "YouTube video URL",
+   "key": "field_av_home_donate_video"
+  },
+  {
+   "name": "donate_subtitle",
+   "type": "text",
+   "label": "Donate Subtitle",
+   "key": "field_av_home_donate_subtitle"
+  },
+  {
+   "name": "donate_title",
+   "type": "text",
+   "label": "Donate Title",
+   "key": "field_av_home_donate_title"
+  },
+  {
+   "name": "donate_text",
+   "type": "textarea",
+   "label": "Donate Text",
+   "rows": 3,
+   "new_lines": "",
+   "key": "field_av_home_donate_text"
+  },
+  {
+   "name": "donate_form",
+   "type": "text",
+   "label": "Contact Form 7 shortcode",
+   "key": "field_av_home_donate_form"
+  },
+  {
+   "name": "donate_bg",
+   "type": "image",
+   "label": "Background (optional)",
+   "return_format": "id",
+   "preview_size": "medium",
+   "library": "all",
+   "key": "field_av_home_donate_bg"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Blog",
+   "placement": "top",
+   "key": "field_av_home_tab68"
+  },
+  {
+   "name": "blog_subtitle",
+   "type": "text",
+   "label": "Blog Subtitle",
+   "key": "field_av_home_blog_subtitle"
+  },
+  {
+   "name": "blog_title",
+   "type": "text",
+   "label": "Blog Title",
+   "key": "field_av_home_blog_title"
+  },
+  {
+   "name": "home_posts",
+   "type": "post_object",
+   "label": "Home Posts",
+   "post_type": [
+    "post"
+   ],
+   "multiple": 1,
+   "return_format": "id",
+   "ui": 1,
+   "allow_null": 1,
+   "key": "field_av_home_home_posts"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Newsletter",
+   "placement": "top",
+   "key": "field_av_home_tab72"
+  },
+  {
+   "name": "newsletter_subtitle",
+   "type": "text",
+   "label": "Newsletter Subtitle",
+   "key": "field_av_home_newsletter_subtitle"
+  },
+  {
+   "name": "newsletter_title",
+   "type": "text",
+   "label": "Newsletter Title",
+   "key": "field_av_home_newsletter_title"
+  },
+  {
+   "name": "newsletter_text",
+   "type": "textarea",
+   "label": "Newsletter Text",
+   "rows": 3,
+   "new_lines": "",
+   "key": "field_av_home_newsletter_text"
+  },
+  {
+   "name": "newsletter_form",
+   "type": "text",
+   "label": "Contact Form 7 shortcode",
+   "key": "field_av_home_newsletter_form"
+  },
+  {
+   "name": "newsletter_bg",
+   "type": "image",
+   "label": "Background (optional)",
+   "return_format": "id",
+   "preview_size": "medium",
+   "library": "all",
+   "key": "field_av_home_newsletter_bg"
+  }
+ ],
+ "location": [
+  [
+   {
+    "param": "page_template",
+    "operator": "==",
+    "value": "page-templates/home.php"
+   }
+  ]
+ ],
+ "menu_order": 1,
+ "position": "normal",
+ "style": "default",
+ "label_placement": "top",
+ "instruction_placement": "label",
+ "hide_on_screen": "",
+ "active": true,
+ "description": ""
+}

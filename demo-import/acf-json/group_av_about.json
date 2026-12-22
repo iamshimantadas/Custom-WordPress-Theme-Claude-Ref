@@ -1,0 +1,280 @@
+{
+ "key": "group_av_about",
+ "title": "About Page",
+ "fields": [
+  {
+   "name": "",
+   "type": "tab",
+   "label": "About",
+   "placement": "top",
+   "key": "field_av_about_tab0"
+  },
+  {
+   "name": "",
+   "type": "message",
+   "label": "Common section",
+   "message": "Edit this section in Theme Settings > Common Sections.",
+   "key": "field_av_about_message1"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Vision & Mission",
+   "placement": "top",
+   "key": "field_av_about_tab2"
+  },
+  {
+   "name": "vm_subtitle",
+   "type": "text",
+   "label": "Vm Subtitle",
+   "key": "field_av_about_vm_subtitle"
+  },
+  {
+   "name": "vm_title",
+   "type": "text",
+   "label": "Vm Title",
+   "key": "field_av_about_vm_title"
+  },
+  {
+   "name": "vm_tabs",
+   "type": "repeater",
+   "label": "Tabs",
+   "sub_fields": [
+    {
+     "name": "tab_label",
+     "type": "text",
+     "label": "Tab Label",
+     "key": "field_av_about_vm_tabs_tab_label"
+    },
+    {
+     "name": "subtitle",
+     "type": "text",
+     "label": "Subtitle",
+     "key": "field_av_about_vm_tabs_subtitle"
+    },
+    {
+     "name": "title",
+     "type": "text",
+     "label": "Title",
+     "key": "field_av_about_vm_tabs_title"
+    },
+    {
+     "name": "lead",
+     "type": "textarea",
+     "label": "Lead",
+     "rows": 3,
+     "new_lines": "",
+     "key": "field_av_about_vm_tabs_lead"
+    },
+    {
+     "name": "text",
+     "type": "textarea",
+     "label": "Text",
+     "rows": 3,
+     "new_lines": "",
+     "key": "field_av_about_vm_tabs_text"
+    },
+    {
+     "name": "image",
+     "type": "image",
+     "label": "Image",
+     "return_format": "id",
+     "preview_size": "medium",
+     "library": "all",
+     "key": "field_av_about_vm_tabs_image"
+    }
+   ],
+   "layout": "block",
+   "button_label": "Add Row",
+   "key": "field_av_about_vm_tabs"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Counters",
+   "placement": "top",
+   "key": "field_av_about_tab6"
+  },
+  {
+   "name": "",
+   "type": "message",
+   "label": "Common section",
+   "message": "Edit this section in Theme Settings > Common Sections.",
+   "key": "field_av_about_message7"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "What We Do",
+   "placement": "top",
+   "key": "field_av_about_tab8"
+  },
+  {
+   "name": "wwd_subtitle",
+   "type": "text",
+   "label": "Wwd Subtitle",
+   "key": "field_av_about_wwd_subtitle"
+  },
+  {
+   "name": "wwd_title",
+   "type": "text",
+   "label": "Wwd Title",
+   "key": "field_av_about_wwd_title"
+  },
+  {
+   "name": "wwd_items",
+   "type": "repeater",
+   "label": "Wwd Items",
+   "sub_fields": [
+    {
+     "name": "icon",
+     "type": "image",
+     "label": "Icon",
+     "return_format": "id",
+     "preview_size": "medium",
+     "library": "all",
+     "key": "field_av_about_wwd_items_icon"
+    },
+    {
+     "name": "title",
+     "type": "text",
+     "label": "Title",
+     "key": "field_av_about_wwd_items_title"
+    },
+    {
+     "name": "text",
+     "type": "textarea",
+     "label": "Text",
+     "rows": 3,
+     "new_lines": "",
+     "key": "field_av_about_wwd_items_text"
+    }
+   ],
+   "layout": "block",
+   "button_label": "Add Row",
+   "key": "field_av_about_wwd_items"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Team",
+   "placement": "top",
+   "key": "field_av_about_tab12"
+  },
+  {
+   "name": "team_subtitle",
+   "type": "text",
+   "label": "Team Subtitle",
+   "key": "field_av_about_team_subtitle"
+  },
+  {
+   "name": "team_title",
+   "type": "text",
+   "label": "Team Title",
+   "key": "field_av_about_team_title"
+  },
+  {
+   "name": "team_members",
+   "type": "post_object",
+   "label": "Team Members",
+   "post_type": [
+    "team_member"
+   ],
+   "multiple": 1,
+   "return_format": "id",
+   "ui": 1,
+   "allow_null": 1,
+   "key": "field_av_about_team_members"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Pastors Message",
+   "placement": "top",
+   "key": "field_av_about_tab16"
+  },
+  {
+   "name": "pm_image",
+   "type": "image",
+   "label": "Pm Image",
+   "return_format": "id",
+   "preview_size": "medium",
+   "library": "all",
+   "key": "field_av_about_pm_image"
+  },
+  {
+   "name": "pm_subtitle",
+   "type": "text",
+   "label": "Pm Subtitle",
+   "key": "field_av_about_pm_subtitle"
+  },
+  {
+   "name": "pm_title",
+   "type": "text",
+   "label": "Pm Title",
+   "key": "field_av_about_pm_title"
+  },
+  {
+   "name": "pm_lead",
+   "type": "textarea",
+   "label": "Pm Lead",
+   "rows": 3,
+   "new_lines": "",
+   "key": "field_av_about_pm_lead"
+  },
+  {
+   "name": "pm_text",
+   "type": "textarea",
+   "label": "Pm Text",
+   "rows": 3,
+   "new_lines": "",
+   "key": "field_av_about_pm_text"
+  },
+  {
+   "name": "pm_signature",
+   "type": "image",
+   "label": "Pm Signature",
+   "return_format": "id",
+   "preview_size": "medium",
+   "library": "all",
+   "key": "field_av_about_pm_signature"
+  },
+  {
+   "name": "pm_role",
+   "type": "text",
+   "label": "Pm Role",
+   "key": "field_av_about_pm_role"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Core Values",
+   "placement": "top",
+   "key": "field_av_about_tab24"
+  },
+  {
+   "name": "",
+   "type": "message",
+   "label": "Common section",
+   "message": "Edit this section in Theme Settings > Common Sections.",
+   "key": "field_av_about_message25"
+  }
+ ],
+ "location": [
+  [
+   {
+    "param": "page_template",
+    "operator": "==",
+    "value": "page-templates/about.php"
+   }
+  ]
+ ],
+ "menu_order": 1,
+ "position": "normal",
+ "style": "default",
+ "label_placement": "top",
+ "instruction_placement": "label",
+ "hide_on_screen": "",
+ "active": true,
+ "description": ""
+}

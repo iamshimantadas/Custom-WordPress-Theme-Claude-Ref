@@ -1,0 +1,215 @@
+{
+ "key": "group_av_single_options",
+ "title": "Detail Pages",
+ "fields": [
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Service sidebar",
+   "placement": "top",
+   "key": "field_av_single_options_tab0"
+  },
+  {
+   "name": "service_sidebar_title",
+   "type": "text",
+   "label": "Service Sidebar Title",
+   "key": "field_av_single_options_service_sidebar_title"
+  },
+  {
+   "name": "service_sidebar_list",
+   "type": "post_object",
+   "label": "Service Sidebar List",
+   "post_type": [
+    "service"
+   ],
+   "multiple": 1,
+   "return_format": "id",
+   "ui": 1,
+   "allow_null": 1,
+   "key": "field_av_single_options_service_sidebar_list"
+  },
+  {
+   "name": "service_cta_icon",
+   "type": "image",
+   "label": "Service Cta Icon",
+   "return_format": "id",
+   "preview_size": "medium",
+   "library": "all",
+   "key": "field_av_single_options_service_cta_icon"
+  },
+  {
+   "name": "service_cta_title",
+   "type": "text",
+   "label": "Service Cta Title",
+   "key": "field_av_single_options_service_cta_title"
+  },
+  {
+   "name": "service_cta_text",
+   "type": "textarea",
+   "label": "Service Cta Text",
+   "rows": 3,
+   "new_lines": "",
+   "key": "field_av_single_options_service_cta_text"
+  },
+  {
+   "name": "service_cta_button",
+   "type": "link",
+   "label": "Service Cta Button",
+   "return_format": "array",
+   "key": "field_av_single_options_service_cta_button"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Sermon sidebar",
+   "placement": "top",
+   "key": "field_av_single_options_tab7"
+  },
+  {
+   "name": "sermon_about_title",
+   "type": "text",
+   "label": "Sermon About Title",
+   "key": "field_av_single_options_sermon_about_title"
+  },
+  {
+   "name": "sermon_from_label",
+   "type": "text",
+   "label": "Sermon From Label",
+   "key": "field_av_single_options_sermon_from_label"
+  },
+  {
+   "name": "sermon_category_label",
+   "type": "text",
+   "label": "Sermon Category Label",
+   "key": "field_av_single_options_sermon_category_label"
+  },
+  {
+   "name": "sermon_date_label",
+   "type": "text",
+   "label": "Sermon Date Label",
+   "key": "field_av_single_options_sermon_date_label"
+  },
+  {
+   "name": "share_title",
+   "type": "text",
+   "label": "Share Title",
+   "key": "field_av_single_options_share_title"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Campaign sidebar",
+   "placement": "top",
+   "key": "field_av_single_options_tab13"
+  },
+  {
+   "name": "give_title",
+   "type": "text",
+   "label": "Give Title",
+   "key": "field_av_single_options_give_title"
+  },
+  {
+   "name": "give_text",
+   "type": "textarea",
+   "label": "Give Text",
+   "rows": 3,
+   "new_lines": "",
+   "key": "field_av_single_options_give_text"
+  },
+  {
+   "name": "campaign_form",
+   "type": "text",
+   "label": "Contact Form 7 shortcode",
+   "key": "field_av_single_options_campaign_form"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Ministry sidebar",
+   "placement": "top",
+   "key": "field_av_single_options_tab17"
+  },
+  {
+   "name": "times_title",
+   "type": "text",
+   "label": "Times Title",
+   "key": "field_av_single_options_times_title"
+  },
+  {
+   "name": "schedule_title",
+   "type": "text",
+   "label": "Schedule Title",
+   "key": "field_av_single_options_schedule_title"
+  },
+  {
+   "name": "location_title",
+   "type": "text",
+   "label": "Location Title",
+   "key": "field_av_single_options_location_title"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "404 page",
+   "placement": "top",
+   "key": "field_av_single_options_tab21"
+  },
+  {
+   "name": "error_header_title",
+   "type": "text",
+   "label": "Error Header Title",
+   "key": "field_av_single_options_error_header_title"
+  },
+  {
+   "name": "error_crumb",
+   "type": "text",
+   "label": "Error Crumb",
+   "key": "field_av_single_options_error_crumb"
+  },
+  {
+   "name": "error_image",
+   "type": "image",
+   "label": "Error Image",
+   "return_format": "id",
+   "preview_size": "medium",
+   "library": "all",
+   "key": "field_av_single_options_error_image"
+  },
+  {
+   "name": "error_title",
+   "type": "text",
+   "label": "Error Title",
+   "key": "field_av_single_options_error_title"
+  },
+  {
+   "name": "error_text",
+   "type": "text",
+   "label": "Error Text",
+   "key": "field_av_single_options_error_text"
+  },
+  {
+   "name": "error_button",
+   "type": "link",
+   "label": "Error Button",
+   "return_format": "array",
+   "key": "field_av_single_options_error_button"
+  }
+ ],
+ "location": [
+  [
+   {
+    "param": "options_page",
+    "operator": "==",
+    "value": "avenix-detail"
+   }
+  ]
+ ],
+ "menu_order": 0,
+ "position": "normal",
+ "style": "default",
+ "label_placement": "top",
+ "instruction_placement": "label",
+ "hide_on_screen": "",
+ "active": true,
+ "description": ""
+}

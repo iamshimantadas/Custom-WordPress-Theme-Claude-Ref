@@ -1,0 +1,37 @@
+{
+ "key": "group_av_ministries_page",
+ "title": "Ministries Page",
+ "fields": [
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Ministries",
+   "placement": "top",
+   "key": "field_av_ministries_page_tab0"
+  },
+  {
+   "name": "ministries_per_page",
+   "type": "number",
+   "label": "Items per page",
+   "min": 1,
+   "key": "field_av_ministries_page_ministries_per_page"
+  }
+ ],
+ "location": [
+  [
+   {
+    "param": "page_template",
+    "operator": "==",
+    "value": "page-templates/ministries.php"
+   }
+  ]
+ ],
+ "menu_order": 1,
+ "position": "normal",
+ "style": "default",
+ "label_placement": "top",
+ "instruction_placement": "label",
+ "hide_on_screen": "",
+ "active": true,
+ "description": ""
+}

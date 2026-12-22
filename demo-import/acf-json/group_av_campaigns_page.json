@@ -1,0 +1,37 @@
+{
+ "key": "group_av_campaigns_page",
+ "title": "Campaigns Page",
+ "fields": [
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Campaigns",
+   "placement": "top",
+   "key": "field_av_campaigns_page_tab0"
+  },
+  {
+   "name": "campaigns_per_page",
+   "type": "number",
+   "label": "Items per page",
+   "min": 1,
+   "key": "field_av_campaigns_page_campaigns_per_page"
+  }
+ ],
+ "location": [
+  [
+   {
+    "param": "page_template",
+    "operator": "==",
+    "value": "page-templates/campaigns.php"
+   }
+  ]
+ ],
+ "menu_order": 1,
+ "position": "normal",
+ "style": "default",
+ "label_placement": "top",
+ "instruction_placement": "label",
+ "hide_on_screen": "",
+ "active": true,
+ "description": ""
+}

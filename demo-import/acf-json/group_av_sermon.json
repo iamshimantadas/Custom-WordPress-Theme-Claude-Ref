@@ -1,0 +1,95 @@
+{
+ "key": "group_av_sermon",
+ "title": "Sermon",
+ "fields": [
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Card",
+   "placement": "top",
+   "key": "field_av_sermon_tab0"
+  },
+  {
+   "name": "card_image",
+   "type": "image",
+   "label": "Card Image",
+   "return_format": "id",
+   "preview_size": "medium",
+   "library": "all",
+   "key": "field_av_sermon_card_image"
+  },
+  {
+   "name": "speaker",
+   "type": "text",
+   "label": "Speaker",
+   "key": "field_av_sermon_speaker"
+  },
+  {
+   "name": "sermon_date",
+   "type": "date_picker",
+   "label": "Sermon Date",
+   "display_format": "d M Y",
+   "return_format": "Ymd",
+   "key": "field_av_sermon_sermon_date"
+  },
+  {
+   "name": "time_text",
+   "type": "text",
+   "label": "Time Text",
+   "instructions": "For example: on 7:00 am - 11:00 am",
+   "key": "field_av_sermon_time_text"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Audio",
+   "placement": "top",
+   "key": "field_av_sermon_tab5"
+  },
+  {
+   "name": "audio_url",
+   "type": "url",
+   "label": "Audio Url",
+   "key": "field_av_sermon_audio_url"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Content",
+   "placement": "top",
+   "key": "field_av_sermon_tab7"
+  },
+  {
+   "name": "entry_title",
+   "type": "text",
+   "label": "Entry Title",
+   "key": "field_av_sermon_entry_title"
+  },
+  {
+   "name": "entry_content",
+   "type": "wysiwyg",
+   "label": "Entry Content",
+   "tabs": "all",
+   "toolbar": "full",
+   "media_upload": 1,
+   "key": "field_av_sermon_entry_content"
+  }
+ ],
+ "location": [
+  [
+   {
+    "param": "post_type",
+    "operator": "==",
+    "value": "sermon"
+   }
+  ]
+ ],
+ "menu_order": 0,
+ "position": "normal",
+ "style": "default",
+ "label_placement": "top",
+ "instruction_placement": "label",
+ "hide_on_screen": "",
+ "active": true,
+ "description": ""
+}

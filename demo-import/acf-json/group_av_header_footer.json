@@ -1,0 +1,232 @@
+{
+ "key": "group_av_header_footer",
+ "title": "Header & Footer",
+ "fields": [
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Preloader",
+   "placement": "top",
+   "key": "field_av_header_footer_tab0"
+  },
+  {
+   "name": "preloader_icon",
+   "type": "image",
+   "label": "Preloader Icon",
+   "return_format": "id",
+   "preview_size": "medium",
+   "library": "all",
+   "key": "field_av_header_footer_preloader_icon"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Header",
+   "placement": "top",
+   "key": "field_av_header_footer_tab2"
+  },
+  {
+   "name": "header_logo",
+   "type": "image",
+   "label": "Header Logo",
+   "return_format": "id",
+   "preview_size": "medium",
+   "library": "all",
+   "key": "field_av_header_footer_header_logo"
+  },
+  {
+   "name": "header_favicon",
+   "type": "image",
+   "label": "Header Favicon",
+   "return_format": "id",
+   "preview_size": "medium",
+   "library": "all",
+   "instructions": "Used only when no Site Icon is set.",
+   "key": "field_av_header_footer_header_favicon"
+  },
+  {
+   "name": "header_button",
+   "type": "link",
+   "label": "Header Button",
+   "return_format": "array",
+   "key": "field_av_header_footer_header_button"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Page Header",
+   "placement": "top",
+   "key": "field_av_header_footer_tab6"
+  },
+  {
+   "name": "breadcrumb_home_label",
+   "type": "text",
+   "label": "Breadcrumb Home Label",
+   "key": "field_av_header_footer_breadcrumb_home_label"
+  },
+  {
+   "name": "services_page",
+   "type": "post_object",
+   "label": "Services Page",
+   "post_type": [
+    "page"
+   ],
+   "multiple": 0,
+   "return_format": "id",
+   "ui": 1,
+   "allow_null": 1,
+   "key": "field_av_header_footer_services_page"
+  },
+  {
+   "name": "ministries_page",
+   "type": "post_object",
+   "label": "Ministries Page",
+   "post_type": [
+    "page"
+   ],
+   "multiple": 0,
+   "return_format": "id",
+   "ui": 1,
+   "allow_null": 1,
+   "key": "field_av_header_footer_ministries_page"
+  },
+  {
+   "name": "sermons_page",
+   "type": "post_object",
+   "label": "Sermons Page",
+   "post_type": [
+    "page"
+   ],
+   "multiple": 0,
+   "return_format": "id",
+   "ui": 1,
+   "allow_null": 1,
+   "key": "field_av_header_footer_sermons_page"
+  },
+  {
+   "name": "campaigns_page",
+   "type": "post_object",
+   "label": "Campaigns Page",
+   "post_type": [
+    "page"
+   ],
+   "multiple": 0,
+   "return_format": "id",
+   "ui": 1,
+   "allow_null": 1,
+   "key": "field_av_header_footer_campaigns_page"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Footer",
+   "placement": "top",
+   "key": "field_av_header_footer_tab12"
+  },
+  {
+   "name": "footer_logo",
+   "type": "image",
+   "label": "Footer Logo",
+   "return_format": "id",
+   "preview_size": "medium",
+   "library": "all",
+   "key": "field_av_header_footer_footer_logo"
+  },
+  {
+   "name": "footer_text",
+   "type": "textarea",
+   "label": "Footer Text",
+   "rows": 3,
+   "new_lines": "",
+   "key": "field_av_header_footer_footer_text"
+  },
+  {
+   "name": "social_links",
+   "type": "repeater",
+   "label": "Social links (footer, sharing)",
+   "sub_fields": [
+    {
+     "name": "icon",
+     "type": "text",
+     "label": "Font Awesome class",
+     "key": "field_av_header_footer_social_links_icon"
+    },
+    {
+     "name": "url",
+     "type": "text",
+     "label": "Link",
+     "key": "field_av_header_footer_social_links_url"
+    }
+   ],
+   "layout": "table",
+   "button_label": "Add Row",
+   "key": "field_av_header_footer_social_links"
+  },
+  {
+   "name": "footer_menu_1_title",
+   "type": "text",
+   "label": "Footer Menu 1 Title",
+   "key": "field_av_header_footer_footer_menu_1_title"
+  },
+  {
+   "name": "footer_menu_2_title",
+   "type": "text",
+   "label": "Footer Menu 2 Title",
+   "key": "field_av_header_footer_footer_menu_2_title"
+  },
+  {
+   "name": "footer_contact_title",
+   "type": "text",
+   "label": "Footer Contact Title",
+   "key": "field_av_header_footer_footer_contact_title"
+  },
+  {
+   "name": "footer_contacts",
+   "type": "repeater",
+   "label": "Footer Contacts",
+   "sub_fields": [
+    {
+     "name": "icon",
+     "type": "image",
+     "label": "Icon",
+     "return_format": "id",
+     "preview_size": "medium",
+     "library": "all",
+     "key": "field_av_header_footer_footer_contacts_icon"
+    },
+    {
+     "name": "text",
+     "type": "text",
+     "label": "Text",
+     "key": "field_av_header_footer_footer_contacts_text"
+    }
+   ],
+   "layout": "block",
+   "button_label": "Add Row",
+   "key": "field_av_header_footer_footer_contacts"
+  },
+  {
+   "name": "footer_copyright",
+   "type": "text",
+   "label": "Footer Copyright",
+   "key": "field_av_header_footer_footer_copyright"
+  }
+ ],
+ "location": [
+  [
+   {
+    "param": "options_page",
+    "operator": "==",
+    "value": "avenix-settings"
+   }
+  ]
+ ],
+ "menu_order": 0,
+ "position": "normal",
+ "style": "default",
+ "label_placement": "top",
+ "instruction_placement": "label",
+ "hide_on_screen": "",
+ "active": true,
+ "description": ""
+}

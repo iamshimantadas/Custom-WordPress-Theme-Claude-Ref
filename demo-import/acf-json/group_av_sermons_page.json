@@ -1,0 +1,37 @@
+{
+ "key": "group_av_sermons_page",
+ "title": "Sermons Page",
+ "fields": [
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Sermons",
+   "placement": "top",
+   "key": "field_av_sermons_page_tab0"
+  },
+  {
+   "name": "sermons_per_page",
+   "type": "number",
+   "label": "Items per page",
+   "min": 1,
+   "key": "field_av_sermons_page_sermons_per_page"
+  }
+ ],
+ "location": [
+  [
+   {
+    "param": "page_template",
+    "operator": "==",
+    "value": "page-templates/sermons.php"
+   }
+  ]
+ ],
+ "menu_order": 1,
+ "position": "normal",
+ "style": "default",
+ "label_placement": "top",
+ "instruction_placement": "label",
+ "hide_on_screen": "",
+ "active": true,
+ "description": ""
+}

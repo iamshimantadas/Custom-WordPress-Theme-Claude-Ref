@@ -1,0 +1,22 @@
+{
+ "key": "ui_options_page_av_avenix_detail",
+ "title": "Detail Pages",
+ "page_title": "Detail Pages",
+ "menu_title": "Detail Pages",
+ "menu_slug": "avenix-detail",
+ "parent_slug": "avenix-settings",
+ "advanced_configuration": true,
+ "menu_order": 2,
+ "active": true,
+ "capability": "edit_posts",
+ "redirect": false,
+ "post_id": "options",
+ "autoload": false,
+ "update_button": "Update",
+ "updated_message": "Options Updated",
+ "menu_icon": {
+  "type": "dashicons",
+  "value": "dashicons-admin-generic"
+ },
+ "position": ""
+}

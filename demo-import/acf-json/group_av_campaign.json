@@ -1,0 +1,162 @@
+{
+ "key": "group_av_campaign",
+ "title": "Campaign",
+ "fields": [
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Card",
+   "placement": "top",
+   "key": "field_av_campaign_tab0"
+  },
+  {
+   "name": "card_image",
+   "type": "image",
+   "label": "Card Image",
+   "return_format": "id",
+   "preview_size": "medium",
+   "library": "all",
+   "key": "field_av_campaign_card_image"
+  },
+  {
+   "name": "card_text",
+   "type": "textarea",
+   "label": "Card Text",
+   "rows": 3,
+   "new_lines": "",
+   "key": "field_av_campaign_card_text"
+  },
+  {
+   "name": "card_current",
+   "type": "text",
+   "label": "Current amount",
+   "key": "field_av_campaign_card_current"
+  },
+  {
+   "name": "card_target",
+   "type": "text",
+   "label": "Target amount",
+   "key": "field_av_campaign_card_target"
+  },
+  {
+   "name": "card_percent",
+   "type": "number",
+   "label": "Card Percent",
+   "min": 0,
+   "max": 100,
+   "key": "field_av_campaign_card_percent"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Progress",
+   "placement": "top",
+   "key": "field_av_campaign_tab6"
+  },
+  {
+   "name": "percent",
+   "type": "number",
+   "label": "Progress bar percent",
+   "min": 0,
+   "max": 100,
+   "key": "field_av_campaign_percent"
+  },
+  {
+   "name": "raised",
+   "type": "text",
+   "label": "Raised",
+   "key": "field_av_campaign_raised"
+  },
+  {
+   "name": "donations",
+   "type": "text",
+   "label": "Donations",
+   "key": "field_av_campaign_donations"
+  },
+  {
+   "name": "goal",
+   "type": "text",
+   "label": "Goal",
+   "key": "field_av_campaign_goal"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Content",
+   "placement": "top",
+   "key": "field_av_campaign_tab11"
+  },
+  {
+   "name": "entry_title",
+   "type": "text",
+   "label": "Entry Title",
+   "key": "field_av_campaign_entry_title"
+  },
+  {
+   "name": "entry_content",
+   "type": "wysiwyg",
+   "label": "Entry Content",
+   "tabs": "all",
+   "toolbar": "full",
+   "media_upload": 1,
+   "key": "field_av_campaign_entry_content"
+  },
+  {
+   "name": "entry_gallery",
+   "type": "gallery",
+   "label": "Entry Gallery",
+   "return_format": "id",
+   "preview_size": "thumbnail",
+   "key": "field_av_campaign_entry_gallery"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "FAQs",
+   "placement": "top",
+   "key": "field_av_campaign_tab15"
+  },
+  {
+   "name": "faqs",
+   "type": "repeater",
+   "label": "FAQs",
+   "sub_fields": [
+    {
+     "name": "question",
+     "type": "text",
+     "label": "Question",
+     "key": "field_av_campaign_faqs_question"
+    },
+    {
+     "name": "answer",
+     "type": "textarea",
+     "label": "Answer",
+     "rows": 3,
+     "new_lines": "",
+     "key": "field_av_campaign_faqs_answer"
+    }
+   ],
+   "layout": "block",
+   "button_label": "Add Row",
+   "instructions": "Leave empty to use the common FAQs (Theme Settings > Common Sections).",
+   "key": "field_av_campaign_faqs"
+  }
+ ],
+ "location": [
+  [
+   {
+    "param": "post_type",
+    "operator": "==",
+    "value": "campaign"
+   }
+  ]
+ ],
+ "menu_order": 0,
+ "position": "normal",
+ "style": "default",
+ "label_placement": "top",
+ "instruction_placement": "label",
+ "hide_on_screen": "",
+ "active": true,
+ "description": ""
+}

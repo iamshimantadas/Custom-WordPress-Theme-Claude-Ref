@@ -1,0 +1,140 @@
+{
+ "key": "group_av_service",
+ "title": "Service",
+ "fields": [
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Page Header",
+   "placement": "top",
+   "key": "field_av_service_tab0"
+  },
+  {
+   "name": "header_title",
+   "type": "text",
+   "label": "Header Title",
+   "key": "field_av_service_header_title"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Card",
+   "placement": "top",
+   "key": "field_av_service_tab2"
+  },
+  {
+   "name": "card_icon",
+   "type": "image",
+   "label": "Card Icon",
+   "return_format": "id",
+   "preview_size": "medium",
+   "library": "all",
+   "key": "field_av_service_card_icon"
+  },
+  {
+   "name": "card_text",
+   "type": "textarea",
+   "label": "Card Text",
+   "rows": 3,
+   "new_lines": "",
+   "key": "field_av_service_card_text"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Slider",
+   "placement": "top",
+   "key": "field_av_service_tab5"
+  },
+  {
+   "name": "slides",
+   "type": "repeater",
+   "label": "Slides",
+   "sub_fields": [
+    {
+     "name": "image",
+     "type": "image",
+     "label": "Image",
+     "return_format": "id",
+     "preview_size": "medium",
+     "library": "all",
+     "key": "field_av_service_slides_image"
+    }
+   ],
+   "layout": "block",
+   "button_label": "Add Row",
+   "key": "field_av_service_slides"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Content",
+   "placement": "top",
+   "key": "field_av_service_tab7"
+  },
+  {
+   "name": "entry_title",
+   "type": "text",
+   "label": "Entry Title",
+   "key": "field_av_service_entry_title"
+  },
+  {
+   "name": "entry_content",
+   "type": "wysiwyg",
+   "label": "Entry Content",
+   "tabs": "all",
+   "toolbar": "full",
+   "media_upload": 1,
+   "key": "field_av_service_entry_content"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "FAQs",
+   "placement": "top",
+   "key": "field_av_service_tab10"
+  },
+  {
+   "name": "faqs",
+   "type": "repeater",
+   "label": "FAQs",
+   "sub_fields": [
+    {
+     "name": "question",
+     "type": "text",
+     "label": "Question",
+     "key": "field_av_service_faqs_question"
+    },
+    {
+     "name": "answer",
+     "type": "textarea",
+     "label": "Answer",
+     "rows": 3,
+     "new_lines": "",
+     "key": "field_av_service_faqs_answer"
+    }
+   ],
+   "layout": "block",
+   "button_label": "Add Row",
+   "instructions": "Leave empty to use the common FAQs (Theme Settings > Common Sections).",
+   "key": "field_av_service_faqs"
+  }
+ ],
+ "location": [
+  [
+   {
+    "param": "post_type",
+    "operator": "==",
+    "value": "service"
+   }
+  ]
+ ],
+ "menu_order": 0,
+ "position": "normal",
+ "style": "default",
+ "label_placement": "top",
+ "instruction_placement": "label",
+ "hide_on_screen": "",
+ "active": true,
+ "description": ""
+}

@@ -1,0 +1,51 @@
+{
+ "key": "taxonomy_av_sermon_category",
+ "title": "Sermon Categories",
+ "taxonomy": "sermon_category",
+ "object_type": [
+  "sermon"
+ ],
+ "active": true,
+ "advanced_configuration": true,
+ "labels": {
+  "popular_items": "",
+  "parent_item": "",
+  "parent_item_colon": "",
+  "name_field_description": "",
+  "slug_field_description": "",
+  "parent_field_description": "",
+  "desc_field_description": "",
+  "separate_items_with_commas": "",
+  "add_or_remove_items": "",
+  "choose_from_most_used": "",
+  "no_terms": "",
+  "filter_by_item": "",
+  "items_list_navigation": "",
+  "items_list": "",
+  "most_used": "",
+  "back_to_items": "",
+  "item_link": "",
+  "item_link_description": "",
+  "view_item": "",
+  "update_item": "",
+  "new_item_name": "",
+  "not_found": "",
+  "name": "Sermon Categories",
+  "singular_name": "Sermon Category",
+  "menu_name": "Categories",
+  "search_items": "Search Sermon Categories",
+  "all_items": "All Sermon Categories",
+  "edit_item": "Edit Sermon Category",
+  "add_new_item": "Add New Sermon Category"
+ },
+ "public": false,
+ "publicly_queryable": false,
+ "hierarchical": true,
+ "show_ui": true,
+ "show_in_menu": true,
+ "show_admin_column": true,
+ "show_in_rest": true,
+ "rewrite": {
+  "permalink_rewrite": "no_permalink"
+ }
+}

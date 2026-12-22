@@ -1,0 +1,38 @@
+{
+ "key": "group_av_gallery_page",
+ "title": "Gallery Page",
+ "fields": [
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Gallery",
+   "placement": "top",
+   "key": "field_av_gallery_page_tab0"
+  },
+  {
+   "name": "gallery",
+   "type": "gallery",
+   "label": "Gallery",
+   "return_format": "id",
+   "preview_size": "thumbnail",
+   "key": "field_av_gallery_page_gallery"
+  }
+ ],
+ "location": [
+  [
+   {
+    "param": "page_template",
+    "operator": "==",
+    "value": "page-templates/gallery.php"
+   }
+  ]
+ ],
+ "menu_order": 1,
+ "position": "normal",
+ "style": "default",
+ "label_placement": "top",
+ "instruction_placement": "label",
+ "hide_on_screen": "",
+ "active": true,
+ "description": ""
+}

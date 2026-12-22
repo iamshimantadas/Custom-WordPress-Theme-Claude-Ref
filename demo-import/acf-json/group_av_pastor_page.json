@@ -1,0 +1,44 @@
+{
+ "key": "group_av_pastor_page",
+ "title": "Pastor Page",
+ "fields": [
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Team",
+   "placement": "top",
+   "key": "field_av_pastor_page_tab0"
+  },
+  {
+   "name": "pastor_list",
+   "type": "post_object",
+   "label": "Pastor List",
+   "post_type": [
+    "team_member"
+   ],
+   "multiple": 1,
+   "return_format": "id",
+   "ui": 1,
+   "allow_null": 1,
+   "instructions": "Leave empty to show everyone.",
+   "key": "field_av_pastor_page_pastor_list"
+  }
+ ],
+ "location": [
+  [
+   {
+    "param": "page_template",
+    "operator": "==",
+    "value": "page-templates/pastor.php"
+   }
+  ]
+ ],
+ "menu_order": 1,
+ "position": "normal",
+ "style": "default",
+ "label_placement": "top",
+ "instruction_placement": "label",
+ "hide_on_screen": "",
+ "active": true,
+ "description": ""
+}

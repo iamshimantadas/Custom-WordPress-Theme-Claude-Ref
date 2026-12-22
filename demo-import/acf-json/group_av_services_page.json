@@ -1,0 +1,58 @@
+{
+ "key": "group_av_services_page",
+ "title": "Services Page",
+ "fields": [
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Services",
+   "placement": "top",
+   "key": "field_av_services_page_tab0"
+  },
+  {
+   "name": "services_list",
+   "type": "post_object",
+   "label": "Services List",
+   "post_type": [
+    "service"
+   ],
+   "multiple": 1,
+   "return_format": "id",
+   "ui": 1,
+   "allow_null": 1,
+   "instructions": "Leave empty to show all services.",
+   "key": "field_av_services_page_services_list"
+  },
+  {
+   "name": "",
+   "type": "tab",
+   "label": "Core Values",
+   "placement": "top",
+   "key": "field_av_services_page_tab2"
+  },
+  {
+   "name": "",
+   "type": "message",
+   "label": "Common section",
+   "message": "Edit this section in Theme Settings > Common Sections.",
+   "key": "field_av_services_page_message3"
+  }
+ ],
+ "location": [
+  [
+   {
+    "param": "page_template",
+    "operator": "==",
+    "value": "page-templates/services.php"
+   }
+  ]
+ ],
+ "menu_order": 1,
+ "position": "normal",
+ "style": "default",
+ "label_placement": "top",
+ "instruction_placement": "label",
+ "hide_on_screen": "",
+ "active": true,
+ "description": ""
+}
